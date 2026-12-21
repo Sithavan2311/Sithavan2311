@@ -21,13 +21,13 @@
 
 <p align="center">
   <a href="https://github.com/Sithavan2311/sithavan-portfolio-next">
-    <img src="./assets/card-portfolio.svg" width="32%" alt="Portfolio" />
+    <img src="./assets/card-portfolio.png" width="32%" alt="Portfolio" />
   </a>
   <a href="https://github.com/Sithavan2311/expense-tracker.ai">
-    <img src="./assets/card-expense.svg" width="32%" alt="Expense Tracker" />
+    <img src="./assets/card-expense.png" width="32%" alt="Expense Tracker" />
   </a>
   <a href="https://github.com/Sithavan2311/customer-management-system">
-    <img src="./assets/card-cms.svg" width="32%" alt="Customer Management System" />
+    <img src="./assets/card-cms.png" width="32%" alt="Customer Management System" />
   </a>
 </p>
 
