@@ -2,9 +2,9 @@
 
 <img src="assets/sithavan-monogram-3d.png" width="96" alt="Sithavan 3D monogram" />
 
-# Hi, I'm Sithavan 👋
+# I'm Sithavan 👋
 
-### building useful web, mobile, and open-source tools
+### Building useful web, mobile, and open-source tools
 
 📍 Chennai, Tamil Nadu, India · 𝕏 [@zenvilo](https://x.com/zenvilo) · 🌐 [Portfolio](https://sithavan-portfolio-next.vercel.app/)
 
