@@ -4,7 +4,7 @@
 
 # Hi, I'm Sithavan 👋
 
-### Software developer building useful web, mobile, and open-source tools
+### building useful web, mobile, and open-source tools
 
 📍 Chennai, Tamil Nadu, India · 𝕏 [@zenvilo](https://x.com/zenvilo) · 🌐 [Portfolio](https://sithavan-portfolio-next.vercel.app/)
 
