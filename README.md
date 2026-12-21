@@ -14,7 +14,7 @@
 
 ---
 
-I build practical applications and enjoy taking ideas from interface design through backend and deployment. I'm growing my open-source work across developer tools, skills, websites, and apps.
+I build useful apps from design to deployment and contribute to open-source tools, websites, and projects.
 
 ## Featured projects
 
