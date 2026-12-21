@@ -1,0 +1,134 @@
+<svg width="920" height="230" viewBox="0 0 920 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="bannerClip">
+      <rect width="920" height="230" rx="16"/>
+    </clipPath>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="920" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0D12"/>
+      <stop offset="65%" stop-color="#0E1117"/>
+      <stop offset="100%" stop-color="#13161F"/>
+    </linearGradient>
+    <linearGradient id="asciiGrad" x1="580" y1="20" x2="880" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6EE7B7"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#bannerClip)">
+    <rect width="920" height="230" fill="url(#bgGrad)"/>
+    <circle cx="296.1" cy="97.6" r="0.72" fill="#A7F3D0" fill-opacity="0.19" />
+<circle cx="17.6" cy="91.6" r="0.72" fill="#A7F3D0" fill-opacity="0.33" />
+<circle cx="772.0" cy="157.7" r="0.99" fill="#A7F3D0" fill-opacity="0.13" />
+<circle cx="668.4" cy="160.9" r="0.60" fill="#A7F3D0" fill-opacity="0.30" />
+<circle cx="30.9" cy="119.0" r="0.82" fill="#A7F3D0" fill-opacity="0.27" />
+<circle cx="319.8" cy="72.7" r="1.30" fill="#A7F3D0" fill-opacity="0.17" />
+<circle cx="715.0" cy="112.4" r="0.89" fill="#A7F3D0" fill-opacity="0.19" />
+<circle cx="308.9" cy="91.2" r="0.76" fill="#A7F3D0" fill-opacity="0.27" />
+<circle cx="576.8" cy="78.4" r="1.32" fill="#A7F3D0" fill-opacity="0.15" />
+<circle cx="322.0" cy="139.1" r="1.00" fill="#A7F3D0" fill-opacity="0.19" />
+<circle cx="714.7" cy="177.4" r="1.13" fill="#A7F3D0" fill-opacity="0.13" />
+<circle cx="470.7" cy="215.0" r="1.35" fill="#A7F3D0" fill-opacity="0.34" />
+<circle cx="139.7" cy="58.3" r="1.19" fill="#A7F3D0" fill-opacity="0.22" />
+<circle cx="499.0" cy="88.7" r="0.74" fill="#A7F3D0" fill-opacity="0.16" />
+<circle cx="72.8" cy="135.8" r="0.95" fill="#A7F3D0" fill-opacity="0.23" />
+<circle cx="621.9" cy="164.1" r="0.46" fill="#A7F3D0" fill-opacity="0.13" />
+<circle cx="874.7" cy="44.7" r="1.08" fill="#A7F3D0" fill-opacity="0.11" />
+<circle cx="394.9" cy="151.1" r="0.56" fill="#A7F3D0" fill-opacity="0.22" />
+<circle cx="605.5" cy="153.5" r="0.85" fill="#A7F3D0" fill-opacity="0.16" />
+<circle cx="115.3" cy="165.5" r="1.02" fill="#A7F3D0" fill-opacity="0.23" />
+<circle cx="617.0" cy="45.1" r="1.45" fill="#A7F3D0" fill-opacity="0.10" />
+<circle cx="254.1" cy="55.9" r="1.11" fill="#A7F3D0" fill-opacity="0.07" />
+<circle cx="174.9" cy="56.6" r="0.79" fill="#A7F3D0" fill-opacity="0.11" />
+<circle cx="719.9" cy="110.4" r="1.22" fill="#A7F3D0" fill-opacity="0.28" />
+<circle cx="813.3" cy="206.5" r="0.74" fill="#A7F3D0" fill-opacity="0.28" />
+<circle cx="853.0" cy="200.3" r="0.68" fill="#A7F3D0" fill-opacity="0.15" />
+<circle cx="619.9" cy="80.2" r="0.49" fill="#A7F3D0" fill-opacity="0.25" />
+<circle cx="152.0" cy="92.0" r="1.43" fill="#A7F3D0" fill-opacity="0.31" />
+<circle cx="52.8" cy="93.8" r="1.17" fill="#A7F3D0" fill-opacity="0.07" />
+<circle cx="630.7" cy="87.7" r="1.01" fill="#A7F3D0" fill-opacity="0.21" />
+<circle cx="388.0" cy="146.1" r="0.93" fill="#A7F3D0" fill-opacity="0.18" />
+<circle cx="906.6" cy="103.5" r="1.29" fill="#A7F3D0" fill-opacity="0.27" />
+<circle cx="198.8" cy="68.0" r="1.41" fill="#A7F3D0" fill-opacity="0.10" />
+<circle cx="20.7" cy="125.9" r="1.08" fill="#A7F3D0" fill-opacity="0.19" />
+<circle cx="666.1" cy="191.1" r="1.32" fill="#A7F3D0" fill-opacity="0.08" />
+<circle cx="188.5" cy="156.5" r="1.13" fill="#A7F3D0" fill-opacity="0.30" />
+<circle cx="819.8" cy="143.7" r="1.34" fill="#A7F3D0" fill-opacity="0.09" />
+<circle cx="382.0" cy="64.7" r="0.74" fill="#A7F3D0" fill-opacity="0.22" />
+<circle cx="711.9" cy="75.1" r="0.62" fill="#A7F3D0" fill-opacity="0.16" />
+<circle cx="543.6" cy="188.8" r="1.22" fill="#A7F3D0" fill-opacity="0.20" />
+<circle cx="820.5" cy="108.0" r="1.26" fill="#A7F3D0" fill-opacity="0.20" />
+<circle cx="230.4" cy="164.5" r="1.03" fill="#A7F3D0" fill-opacity="0.11" />
+<circle cx="385.2" cy="119.3" r="1.11" fill="#A7F3D0" fill-opacity="0.12" />
+<circle cx="690.3" cy="182.8" r="1.00" fill="#A7F3D0" fill-opacity="0.25" />
+<circle cx="73.5" cy="58.3" r="1.15" fill="#A7F3D0" fill-opacity="0.22" />
+<circle cx="469.4" cy="54.3" r="1.25" fill="#A7F3D0" fill-opacity="0.16" />
+<circle cx="879.0" cy="174.1" r="1.11" fill="#A7F3D0" fill-opacity="0.27" />
+<circle cx="750.4" cy="73.5" r="0.54" fill="#A7F3D0" fill-opacity="0.18" />
+<circle cx="150.2" cy="100.1" r="1.01" fill="#A7F3D0" fill-opacity="0.17" />
+<circle cx="622.1" cy="109.7" r="0.41" fill="#A7F3D0" fill-opacity="0.09" />
+<circle cx="51.0" cy="157.5" r="0.75" fill="#A7F3D0" fill-opacity="0.19" />
+<circle cx="280.7" cy="76.7" r="0.88" fill="#A7F3D0" fill-opacity="0.21" />
+<circle cx="552.3" cy="45.8" r="1.21" fill="#A7F3D0" fill-opacity="0.29" />
+<circle cx="461.8" cy="101.0" r="0.85" fill="#A7F3D0" fill-opacity="0.20" />
+<circle cx="354.7" cy="173.0" r="1.27" fill="#A7F3D0" fill-opacity="0.10" />
+<circle cx="804.1" cy="177.1" r="1.07" fill="#A7F3D0" fill-opacity="0.31" />
+<circle cx="342.7" cy="162.2" r="0.64" fill="#A7F3D0" fill-opacity="0.23" />
+<circle cx="743.7" cy="151.8" r="0.87" fill="#A7F3D0" fill-opacity="0.21" />
+<circle cx="570.4" cy="207.9" r="0.93" fill="#A7F3D0" fill-opacity="0.06" />
+<circle cx="240.8" cy="36.3" r="0.71" fill="#A7F3D0" fill-opacity="0.20" />
+<circle cx="677.3" cy="29.0" r="1.44" fill="#A7F3D0" fill-opacity="0.20" />
+<circle cx="336.0" cy="16.5" r="0.64" fill="#A7F3D0" fill-opacity="0.16" />
+<circle cx="137.0" cy="41.2" r="0.88" fill="#A7F3D0" fill-opacity="0.28" />
+<circle cx="839.7" cy="161.1" r="1.40" fill="#A7F3D0" fill-opacity="0.17" />
+<circle cx="135.6" cy="126.7" r="0.52" fill="#A7F3D0" fill-opacity="0.12" />
+<circle cx="551.1" cy="38.6" r="1.37" fill="#A7F3D0" fill-opacity="0.11" />
+<circle cx="782.7" cy="202.2" r="1.06" fill="#A7F3D0" fill-opacity="0.28" />
+<circle cx="909.6" cy="131.5" r="0.50" fill="#A7F3D0" fill-opacity="0.29" />
+<circle cx="852.5" cy="65.1" r="0.97" fill="#A7F3D0" fill-opacity="0.22" />
+<circle cx="476.8" cy="219.2" r="1.29" fill="#A7F3D0" fill-opacity="0.22" />
+<circle cx="56.8" cy="197.9" r="0.62" fill="#A7F3D0" fill-opacity="0.30" />
+<circle cx="50.1" cy="188.9" r="1.33" fill="#A7F3D0" fill-opacity="0.14" />
+<circle cx="249.2" cy="170.7" r="1.34" fill="#A7F3D0" fill-opacity="0.21" />
+<circle cx="407.7" cy="124.7" r="0.41" fill="#A7F3D0" fill-opacity="0.13" />
+<circle cx="160.4" cy="101.7" r="1.47" fill="#A7F3D0" fill-opacity="0.20" />
+<circle cx="783.7" cy="94.3" r="1.46" fill="#A7F3D0" fill-opacity="0.24" />
+<circle cx="764.7" cy="135.8" r="0.43" fill="#A7F3D0" fill-opacity="0.13" />
+<circle cx="776.4" cy="54.9" r="0.80" fill="#A7F3D0" fill-opacity="0.18" />
+<circle cx="578.0" cy="41.4" r="0.99" fill="#A7F3D0" fill-opacity="0.09" />
+<circle cx="286.0" cy="86.1" r="0.73" fill="#A7F3D0" fill-opacity="0.08" />
+<circle cx="686.7" cy="185.7" r="0.88" fill="#A7F3D0" fill-opacity="0.10" />
+<circle cx="184.8" cy="111.5" r="0.43" fill="#A7F3D0" fill-opacity="0.22" />
+<circle cx="608.5" cy="107.2" r="1.17" fill="#A7F3D0" fill-opacity="0.24" />
+<circle cx="117.8" cy="158.6" r="0.49" fill="#A7F3D0" fill-opacity="0.12" />
+<circle cx="283.4" cy="147.5" r="0.79" fill="#A7F3D0" fill-opacity="0.33" />
+
+
+    <!-- Left: Large Name + Location Pin -->
+    <text x="56" y="122" fill="#F4F4F5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="-1.5">Sithavan</text>
+
+    <!-- Location Pin SVG Icon -->
+    <g transform="translate(58, 145) scale(0.95)">
+      <path d="M10 1.5C6.41 1.5 3.5 4.41 3.5 8C3.5 12.87 10 19.5 10 19.5C10 19.5 16.5 12.87 16.5 8C16.5 4.41 13.59 1.5 10 1.5Z" stroke="#A1A1AA" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="10" cy="8" r="2.3" stroke="#A1A1AA" stroke-width="1.7"/>
+    </g>
+    <text x="86" y="162" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="400">Chennai, India</text>
+
+    <!-- Right: ASCII Art -->
+    <text x="580" y="44.0" xml:space="preserve" fill="url(#asciiGrad)" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10.5" font-weight="600"> .--------------------------. </text>
+    <text x="580" y="55.5" xml:space="preserve" fill="url(#asciiGrad)" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10.5" font-weight="600"> | o  o  o                  | </text>
+    <text x="580" y="67.0" xml:space="preserve" fill="url(#asciiGrad)" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10.5" font-weight="600"> |--------------------------| </text>
+    <text x="580" y="78.5" xml:space="preserve" fill="url(#asciiGrad)" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10.5" font-weight="600"> |                          | </text>
+    <text x="580" y="90.0" xml:space="preserve" fill="url(#asciiGrad)" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10.5" font-weight="600"> |   .##+.                  | </text>
+    <text x="580" y="101.5" xml:space="preserve" fill="url(#asciiGrad)" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10.5" font-weight="600"> |   .*@@@#+.               | </text>
+    <text x="580" y="113.0" xml:space="preserve" fill="url(#asciiGrad)" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10.5" font-weight="600"> |     .=*@@@#+.            | </text>
+    <text x="580" y="124.5" xml:space="preserve" fill="url(#asciiGrad)" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10.5" font-weight="600"> |       .=*@@@#+.          | </text>
+    <text x="580" y="136.0" xml:space="preserve" fill="url(#asciiGrad)" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10.5" font-weight="600"> |     .=*@@@#+.            | </text>
+    <text x="580" y="147.5" xml:space="preserve" fill="url(#asciiGrad)" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10.5" font-weight="600"> |   .*@@@#+.               | </text>
+    <text x="580" y="159.0" xml:space="preserve" fill="url(#asciiGrad)" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10.5" font-weight="600"> |   .##+.    .==========.  | </text>
+    <text x="580" y="170.5" xml:space="preserve" fill="url(#asciiGrad)" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10.5" font-weight="600"> |            :##########:  | </text>
+    <text x="580" y="182.0" xml:space="preserve" fill="url(#asciiGrad)" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10.5" font-weight="600"> |                          | </text>
+    <text x="580" y="193.5" xml:space="preserve" fill="url(#asciiGrad)" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10.5" font-weight="600"> '--------------------------' </text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="919" height="229" rx="15.5" stroke="#21262D"/>
+</svg>
