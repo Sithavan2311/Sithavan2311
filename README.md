@@ -37,4 +37,4 @@
 
 ### Open source
 
-I'm preparing to publish developer skills, websites, and apps. As projects become ready, I'll add clear setup instructions, examples, and contribution guidance to each repository.
+I'm going to work on skills, websites, and apps, and publish them as repositories
