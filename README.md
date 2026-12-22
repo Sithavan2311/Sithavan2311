@@ -5,7 +5,7 @@
 <br/>
 
 <p align="center">
-  I build useful apps from design to deployment and contribute to open-source tools, websites, and projects.
+
 </p>
 
 <p align="center">
@@ -33,8 +33,7 @@
 
 ### Tools I use
 
-`TypeScript` · `React` · `React Native` · `Expo` · `Python` · `FastAPI` · `PostgreSQL` · `Docker`
+`TypeScript` · `React` · `React Native` ·  `Python` · `FastAPI` · `PostgreSQL` · `Docker`. 'postman' . 'playwright .'java' . 'Node.js'. 
 
 ### Open source
 
-I'm going to work on skills, websites, and apps, and publish them as repositories
