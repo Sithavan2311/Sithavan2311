@@ -33,7 +33,7 @@
 
 ### Tools I use
 
-`TypeScript` · `React` · `React Native` ·  `Python` · `FastAPI` · `PostgreSQL` · `Docker`. 'postman' . 'playwright .'java' . 'Node.js'. 
+`TypeScript` · `React` · `React Native` ·  `Python` · `FastAPI` · `PostgreSQL` · `Docker`. 
 
 ### Open source
 
